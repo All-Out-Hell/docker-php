@@ -84,8 +84,8 @@ php_versions:
         #   - 8.4.16 # Pull latest from Official PHP source
       - minor: "8.5"
         base_os:
-          - name: alpine3.23
           - name: alpine3.24
+          - name: alpine3.25
           - name: bookworm
           - name: trixie
         patch_versions:
@@ -94,8 +94,8 @@ php_versions:
       # so FrankenPHP uses cli.
       - minor: "8.6"
         base_os:
-          - name: alpine3.23
           - name: alpine3.24
+          - name: alpine3.25
           - name: bookworm
           - name: trixie
         patch_versions:
@@ -116,13 +116,13 @@ operating_systems:
         version: alpine3.22
         number: 3.22
         nginx_version: 1.30.9-r1
-      - name: "Alpine 3.23"
-        version: alpine3.23
-        number: 3.23
-        nginx_version: 1.30.9-r1
       - name: "Alpine 3.24"
         version: alpine3.24
         number: 3.24
+        nginx_version: 1.30.9-r1
+      - name: "Alpine 3.25"
+        version: alpine3.25
+        number: 3.25
         nginx_version: 1.30.9-r1
   - family: debian
     default: true
